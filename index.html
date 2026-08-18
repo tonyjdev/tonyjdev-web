@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TonyJDev</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <meta name="description" content="Programador backend de día, gamedev por la noche, actor de doblaje en ciernes, escritor aficionado los domingos." />
+
+    <!-- App CSS -->
+    <link href="assets/styles.css" rel="stylesheet" />
+</head>
+<body class="pt-5">
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top shadow-xl">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#top">TonyJDev</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-3">
+                <li class="nav-item"><a class="nav-link px-3" href="#relatos">Relatos</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#videojuegos">Videojuegos</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="#doblaje">Doblaje</a></li>
+            </ul>
+            <!-- Toggle día/noche -->
+            <div class="ms-lg-3 d-flex align-items-center">
+                <i class="bi bi-sun me-1"></i>
+                <div class="form-check form-switch m-0">
+                    <input class="form-check-input" type="checkbox" role="switch" id="themeToggle" aria-label="Cambiar tema claro/oscuro">
+                </div>
+                <i class="bi bi-moon-stars ms-0"></i>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header id="top" class="hero d-flex align-items-center justify-content-center text-center text-white position-relative">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,.35);"></div>
+    <div class="container position-relative">
+        <h1 class="fw-semibold hero-title">
+            <span class="d-block">Programador backend de día,</span>
+            <span class="d-block">gamedev amateur de noche,</span>
+            <span class="d-block">escritor aficionado los domingos,</span>
+            <span class="d-block">actor de doblaje ocasional.</span>
+        </h1>
+        <!-- Iconos sociales en el hero -->
+        <div class="mt-4 d-flex justify-content-center gap-4">
+            <a class="text-white" href="https://www.instagram.com/tonyjdev/" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="bi bi-instagram fs-1"></i>
+            </a>
+            <a class="text-white" href="https://tonyjdev.itch.io" target="_blank" rel="noopener" aria-label="itch.io">
+                <i class="bi bi-controller fs-1"></i>
+            </a>
+            <a class="text-white" href="https://x.com/tonyjdev" target="_blank" rel="noopener" aria-label="X / Twitter">
+                <i class="bi bi-twitter-x fs-1"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main class="pt-0 pb-3">
+    <!-- RELATOS -->
+    <section id="relatos" class="py-5">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+                <h2 class="h3 m-0">Relatos cortos</h2>
+            </div>
+            <div id="relatos-container" class="row g-4 row-cols-1 row-cols-md-2 row-cols-xl-3"></div>
+        </div>
+    </section>
+
+    <!-- VIDEOJUEGOS -->
+    <section id="videojuegos" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+                <h2 class="h3 m-0">Videojuegos</h2>
+            </div>
+            <div id="videojuegos-container" class="row g-4 row-cols-1 row-cols-md-2 row-cols-xl-3"></div>
+        </div>
+    </section>
+
+    <!-- DOBLAJE -->
+    <section id="doblaje" class="py-5">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+                <h2 class="h3 m-0">Doblaje</h2>
+            </div>
+            <div id="doblaje-container" class="row g-4 row-cols-1 row-cols-md-2 row-cols-xl-3"></div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3">
+        <div class="d-flex align-items-center gap-3">
+            <a class="text-light" href="https://www.instagram.com/tonyjdev/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram fs-4"></i></a>
+            <a class="text-light" href="https://tonyjdev.itch.io" target="_blank" rel="noopener" aria-label="itch.io (genérico)"><i class="bi bi-controller fs-4"></i></a>
+            <a class="text-light" href="https://x.com/tonyjdev" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="bi bi-twitter-x fs-4"></i></a>
+        </div>
+        <div class="small pe-2">Hecho con mucho <i class="bi bi-heart-fill heart"></i> y mucho <i class="bi bi-cup-hot-fill coffee"></i></div>
+    </div>
+</footer>
+
+<!-- Back to top -->
+<button id="btnBackToTop" type="button" class="btn btn-primary btn-lg rounded-circle position-fixed end-0 bottom-0 me-3 mb-3" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- MODAL Relato -->
+<div class="modal fade" id="storyModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="storyModalTitle">Título del relato</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body" id="storyModalBody"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- App JS -->
+<script src="assets/app.js" defer></script>
+</body>
+</html>
