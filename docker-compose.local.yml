@@ -1,0 +1,7 @@
+# Solo para pruebas en local: publica el sitio en un puerto del host.
+# docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
+services:
+  web:
+    image: tonyjdev-web:latest
+    ports:
+      - "${HTTP_PORT:-8080}:80"
