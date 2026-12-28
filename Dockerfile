@@ -11,6 +11,7 @@ COPY index.html comming-soon.html ./
 COPY assets/ ./assets/
 COPY data/ ./data/
 COPY images/ ./images/
+COPY legal/ ./legal/
 
 EXPOSE 80
 
