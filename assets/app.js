@@ -173,14 +173,18 @@
             return `<span class="badge text-bg-secondary me-1">${esc(n || 'Red')}</span>`;
         };
         doblajeEl.innerHTML = (data.doblaje || []).map((d, i) => {
-            must(d, ['title','description','network','image','url'], `doblaje[${i}]`);
+            must(d, ['title','network','image','url'], `doblaje[${i}]`);
+            // titleUrl (opcional): convierte el título en enlace externo
+            const title = d.titleUrl
+                ? `<a href="${esc(d.titleUrl)}" target="_blank" rel="noopener">${esc(d.title)} <i class="bi bi-box-arrow-up-right ms-1"></i></a>`
+                : esc(d.title);
             return `
               <div class="col">
                 <div class="card h-100">
                     <img src="${esc(d.image || '')}" loading="lazy" class="card-img-top" alt="Miniatura ${esc(d.title)}" />
                     <div class="card-body">
-                        <h3 class="h5 card-title">${esc(d.title)}</h3>
-                        <p class="card-text text-secondary">${esc(d.description)}</p>
+                        <h3 class="h5 card-title">${title}</h3>
+                        ${d.description ? `<p class="card-text text-secondary">${esc(d.description)}</p>` : ''}
                     </div>
                     <div class="card-footer d-flex justify-content-between align-items-center small bg-body-tertiary">
                         <span>${
