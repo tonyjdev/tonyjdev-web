@@ -117,11 +117,18 @@
   ],
   "doblaje": [
     {
-      "title": "eldoblaje.com",
-      "titleUrl": "https://www.eldoblaje.com/datos/FichaActorDoblaje.asp?id=232344",
+      "title": "Fandubs",
+      "description": "Mis fandubs en Instagram",
       "network": "Instagram",
       "image": "images/voice-over.jpg",
       "url": "https://www.instagram.com/tonyjdev/"
+    },
+    {
+      "title": "eldoblaje.com",
+      "description": "Mi ficha en eldoblaje.com",
+      "network": "Web",
+      "image": "images/voice-over.jpg",
+      "url": "https://www.eldoblaje.com/datos/FichaActorDoblaje.asp?id=232344"
     }
   ]
 }
